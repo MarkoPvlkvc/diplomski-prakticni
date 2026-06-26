@@ -64,7 +64,7 @@ Available flags: `--n`, `--seed`, `--chunk` (dataset gen); `--cv`, `--random-sta
 | Variable             | Purpose                                                           |
 | -------------------- | ----------------------------------------------------------------- |
 | `OPENROUTER_API_KEY` | LLM provider for `/api/chat`                                      |
-| `LLM_DEFAULT_MODEL`  | OpenRouter model id (default: `deepseek/deepseek-v4-flash`)                   |
+| `LLM_DEFAULT_MODEL`  | OpenRouter model id (default: `deepseek/deepseek-v4-flash`)       |
 | `TAVILY_API_KEY`     | `web_search` tool for the chat agent                              |
 | `PORT`               | Server port (default: 3000)                                       |
 | `LIBFPV_CORE_PATH`   | Override if the C binary lives outside `third-party/libfpv_core/` |
@@ -100,3 +100,7 @@ See `docs/thesis-description.md` for the official Croatian thesis task (zadatak)
 - Database (filesystem-only artifacts)
 - Cloud deployment, Docker (defense runs locally)
 - Bilingual UI (single locale: Croatian)
+
+## GitHub repo link
+
+https://github.com/MarkoPvlkvc/diplomski-prakticni
