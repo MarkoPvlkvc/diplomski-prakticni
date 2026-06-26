@@ -1,0 +1,6 @@
+node_modules
+dist
+src/routes/-routeTree.gen.ts
+src/routes/routeTree.gen.ts
+src/routeTree.gen.ts
+*.log

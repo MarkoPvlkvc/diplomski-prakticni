@@ -1,0 +1,16 @@
+{
+  "name": "diplomski",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "bootstrap": "(cd web && pnpm install) && (cd server && pnpm install) && (cd shared && pnpm install) && (cd python && uv sync)",
+    "dev:web": "cd web && pnpm dev",
+    "dev:server": "cd server && pnpm dev",
+    "seed": "node scripts/seed.mjs",
+    "typecheck:shared": "cd shared && pnpm typecheck",
+    "lint:python": "cd python && uv run ruff check fpv_ml"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}

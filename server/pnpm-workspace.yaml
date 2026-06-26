@@ -1,0 +1,6 @@
+allowBuilds:
+  '@google/genai': false
+  esbuild: true
+  koffi: true
+  onnxruntime-node: true
+  protobufjs: false
